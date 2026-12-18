@@ -1,0 +1,3206 @@
+[
+  {
+    "id": "chef-1",
+    "title": "Gordon Ramsay's Pan-Seared Scallops & Cauliflower Purée",
+    "chef": "Gordon Ramsay",
+    "cuisine": "Mediterranean",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "seafood",
+      "gourmet",
+      "pan-seared",
+      "fine dining"
+    ],
+    "emoji": "🐚",
+    "description": "Caramelized golden sea scallops rested over velvety roasted cauliflower purée with browned butter.",
+    "ingredients": [
+      {
+        "name": "scallops",
+        "qty": 8,
+        "unit": "pcs"
+      },
+      {
+        "name": "cauliflower",
+        "qty": 0.5,
+        "unit": "head"
+      },
+      {
+        "name": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "milk",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Simmer cauliflower florets in milk and water until tender; blend smooth with a knob of butter.",
+      "Pat dry sea scallops thoroughly and season with sea salt and cracked pepper.",
+      "Sear scallops in smoking-hot olive oil for 90 seconds per side until deeply golden, basting with butter and lemon."
+    ],
+    "nutrition": {
+      "kcal": 368,
+      "protein": 25,
+      "carbs": 12,
+      "fat": 25,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "chef-2",
+    "title": "Emeril Lagasse's Shrimp, Okra & Tomato Gumbo",
+    "chef": "Emeril Lagasse",
+    "cuisine": "American Comfort",
+    "mealTime": "Dinner",
+    "prepTime": 20,
+    "cookTime": 35,
+    "servings": 4,
+    "tags": [
+      "seafood",
+      "spicy",
+      "cajun",
+      "stew",
+      "comfort food"
+    ],
+    "emoji": "🍤",
+    "description": "Bold New Orleans-style dark roux gumbo loaded with plump Gulf shrimp, okra, tomatoes, and steamed rice.",
+    "ingredients": [
+      {
+        "name": "shrimp",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "name": "okra",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "onion",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "bell pepper",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "rice",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Whisk butter and flour over medium heat until a rich mahogany roux forms, then sauté onion, bell pepper, and garlic.",
+      "Stir in sliced okra, diced tomatoes, and rich stock; simmer for 20 minutes.",
+      "Fold in seasoned shrimp for 4 minutes until pink and serve over warm white rice."
+    ],
+    "nutrition": {
+      "kcal": 510,
+      "protein": 42,
+      "carbs": 54,
+      "fat": 14,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "chef-3",
+    "title": "Jamie Oliver's 15-Minute Funky Garlic Herb Spaghetti",
+    "chef": "Jamie Oliver",
+    "cuisine": "Italian",
+    "mealTime": "Lunch",
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 2,
+    "tags": [
+      "pasta",
+      "quick",
+      "vegetarian",
+      "italian"
+    ],
+    "emoji": "🍝",
+    "description": "Vibrant speed-cooked spaghetti tossed with sizzling garlic, chili, sweet cherry tomatoes, and fresh basil.",
+    "ingredients": [
+      {
+        "name": "pasta",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "basil",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Drop spaghetti into boiling salted water for 8–9 minutes.",
+      "Sizzle thinly sliced garlic in extra virgin olive oil, then blister halved cherry tomatoes in the pan.",
+      "Toss pasta directly into the pan with torn basil, parmesan, and a splash of starchy pasta water."
+    ],
+    "nutrition": {
+      "kcal": 520,
+      "protein": 20,
+      "carbs": 70,
+      "fat": 18,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "chef-4",
+    "title": "Julia Child's Classic Coq Au Vin",
+    "chef": "Julia Child",
+    "cuisine": "Mediterranean",
+    "mealTime": "Dinner",
+    "prepTime": 25,
+    "cookTime": 45,
+    "servings": 4,
+    "tags": [
+      "french",
+      "braised",
+      "chicken",
+      "comfort food",
+      "wine"
+    ],
+    "emoji": "🍷",
+    "description": "French bistro chicken braised slowly with mushrooms, pearl onions, garlic, and rich wine-herb gravy.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "name": "mushrooms",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "onion",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "potatoes",
+        "qty": 2,
+        "unit": "lb"
+      }
+    ],
+    "steps": [
+      "Brown seasoned chicken pieces in butter and olive oil; set aside.",
+      "Sauté mushrooms, onions, and garlic until caramelized, then deglaze with red wine or rich broth.",
+      "Return chicken to the pot, cover, and braise gently for 30 minutes; serve with tender potatoes."
+    ],
+    "nutrition": {
+      "kcal": 578,
+      "protein": 42,
+      "carbs": 45,
+      "fat": 26,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "chef-5",
+    "title": "Ina Garten's Engagement Lemon Herb Roast Chicken",
+    "chef": "Ina Garten",
+    "cuisine": "American Comfort",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 50,
+    "servings": 4,
+    "tags": [
+      "roast",
+      "chicken",
+      "herbs",
+      "comfort food"
+    ],
+    "emoji": "🍗",
+    "description": "Juicy oven-roasted chicken infused with whole lemons, crushed garlic cloves, butter, and root vegetables.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "name": "lemon",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "onion",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "potatoes",
+        "qty": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Rub chicken with softened butter, olive oil, salt, and pepper; stuff cavity with halved lemon and garlic.",
+      "Scatter wedged potatoes and onions around the roasting pan.",
+      "Roast at 425°F (220°C) until golden skin forms and juices run clear, basting with pan drippings."
+    ],
+    "nutrition": {
+      "kcal": 575,
+      "protein": 41,
+      "carbs": 45,
+      "fat": 26,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "chef-6",
+    "title": "Bobby Flay's Bold Herb-Crusted Prime Rib & Au Jus",
+    "chef": "Bobby Flay",
+    "cuisine": "American Comfort",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 60,
+    "servings": 6,
+    "tags": [
+      "roast",
+      "beef",
+      "steakhouse",
+      "holiday"
+    ],
+    "emoji": "🥩",
+    "description": "Steakhouse-caliber garlic and black pepper crusted beef roast served with savory thyme au jus.",
+    "ingredients": [
+      {
+        "name": "beef",
+        "qty": 2.5,
+        "unit": "lb"
+      },
+      {
+        "name": "garlic",
+        "qty": 9,
+        "unit": "cloves"
+      },
+      {
+        "name": "butter",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "olive oil",
+        "qty": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "onion",
+        "qty": 1.5,
+        "unit": "whole"
+      },
+      {
+        "name": "potatoes",
+        "qty": 3,
+        "unit": "lb"
+      }
+    ],
+    "steps": [
+      "Coat beef roast generously with crushed garlic, cracked black pepper, salt, and olive oil.",
+      "Sear at 450°F for 15 minutes, then roast at 325°F until medium-rare internal temperature.",
+      "Rest 20 minutes while simmering pan drippings with butter and onion for a rich au jus."
+    ],
+    "nutrition": {
+      "kcal": 667,
+      "protein": 38,
+      "carbs": 44,
+      "fat": 38,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "chef-7",
+    "title": "Giada De Laurentiis' Gorgonzola, Honey & Walnut Crostini",
+    "chef": "Giada De Laurentiis",
+    "cuisine": "Italian",
+    "mealTime": "Snacks",
+    "prepTime": 10,
+    "cookTime": 6,
+    "servings": 4,
+    "tags": [
+      "appetizer",
+      "cheese",
+      "crostini",
+      "party"
+    ],
+    "emoji": "🥖",
+    "description": "Crisp toasted baguette slices topped with creamy blue cheese, toasted walnuts, and wildflower honey.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 8,
+        "unit": "slices"
+      },
+      {
+        "name": "cheese",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "name": "walnuts",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Brush sliced rustic bread with olive oil and toast until crisp and golden.",
+      "Spread creamy gorgonzola or blue cheese over warm toasts and top with toasted walnuts.",
+      "Finish with a warm drizzle of honey right before serving."
+    ],
+    "nutrition": {
+      "kcal": 679,
+      "protein": 21,
+      "carbs": 53,
+      "fat": 46,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "chef-8",
+    "title": "Thomas Keller's Crispy-Skin Salmon with Dijon Mustard Sauce",
+    "chef": "Thomas Keller",
+    "cuisine": "Mediterranean",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 12,
+    "servings": 2,
+    "tags": [
+      "seafood",
+      "salmon",
+      "french",
+      "quick"
+    ],
+    "emoji": "🐟",
+    "description": "Bistro-style pan-seared salmon with glass-crisp skin paired with a tangy lemon-mustard butter sauce.",
+    "ingredients": [
+      {
+        "name": "salmon",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "mustard",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "spinach",
+        "qty": 2,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Score and pat dry salmon fillets; sear skin-side down in olive oil until crisp and golden.",
+      "Flip gently for 2 minutes, then rest while whisking butter, Dijon mustard, and lemon juice in the pan.",
+      "Serve salmon over wilted baby spinach spooned with warm mustard sauce."
+    ],
+    "nutrition": {
+      "kcal": 454,
+      "protein": 30,
+      "carbs": 3,
+      "fat": 36,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "chef-9",
+    "title": "J. Kenji López-Alt's Ultra-Crispy Garlic Smashed Potatoes",
+    "chef": "J. Kenji López-Alt",
+    "cuisine": "American Comfort",
+    "mealTime": "Snacks",
+    "prepTime": 15,
+    "cookTime": 35,
+    "servings": 4,
+    "tags": [
+      "potatoes",
+      "crispy",
+      "vegetarian",
+      "side dish"
+    ],
+    "emoji": "🥔",
+    "description": "Boiled baby potatoes smashed flat and roasted in garlic-infused olive oil until shatteringly crisp.",
+    "ingredients": [
+      {
+        "name": "potatoes",
+        "qty": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 8,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Boil baby potatoes in salted water until fork-tender, then drain and steam dry for 5 minutes.",
+      "Gently smash each potato flat on a sheet pan and drizzle with garlic-infused olive oil and melted butter.",
+      "Roast at 450°F (230°C) for 30 minutes until deeply crunchy; finish with grated parmesan."
+    ],
+    "nutrition": {
+      "kcal": 458,
+      "protein": 13,
+      "carbs": 42,
+      "fat": 28,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "chef-10",
+    "title": "Andrew Zimmern's Red Wine-Braised Duck Legs",
+    "chef": "Andrew Zimmern",
+    "cuisine": "Mediterranean",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 60,
+    "servings": 2,
+    "tags": [
+      "duck",
+      "braised",
+      "gourmet",
+      "rich"
+    ],
+    "emoji": "🍗",
+    "description": "Fall-off-the-bone duck legs slow-braised with garlic, aromatics, tomatoes, and rustic root vegetables.",
+    "ingredients": [
+      {
+        "name": "duck",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "onion",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "potatoes",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Render duck legs skin-side down in a heavy Dutch oven until deeply golden.",
+      "Sauté sliced onion, garlic, and diced tomatoes in the pan drippings.",
+      "Return duck legs, add stock, cover, and braise until tender; serve with roasted potatoes."
+    ],
+    "nutrition": {
+      "kcal": 686,
+      "protein": 33,
+      "carbs": 48,
+      "fat": 41,
+      "fiber": 7
+    }
+  },
+  {
+    "id": "xmas-1",
+    "title": "Festive Christmas Standing Rib Roast & Garlic Jus",
+    "cuisine": "Christmas",
+    "mealTime": "Dinner",
+    "prepTime": 20,
+    "cookTime": 75,
+    "servings": 6,
+    "tags": [
+      "christmas",
+      "holiday",
+      "roast",
+      "beef",
+      "feast"
+    ],
+    "emoji": "🎄",
+    "description": "Show-stopping Christmas Eve centerpiece roast rubbed with rosemary, garlic, and sea salt.",
+    "ingredients": [
+      {
+        "name": "beef",
+        "qty": 2.5,
+        "unit": "lb"
+      },
+      {
+        "name": "garlic",
+        "qty": 9,
+        "unit": "cloves"
+      },
+      {
+        "name": "butter",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "potatoes",
+        "qty": 3,
+        "unit": "lb"
+      },
+      {
+        "name": "olive oil",
+        "qty": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "onion",
+        "qty": 1.5,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Rub standing rib roast with softened garlic-herb butter and kosher salt.",
+      "Roast on a rack over quartered onions and potatoes until desired doneness.",
+      "Rest 25 minutes before carving thick slices with warm pan jus."
+    ],
+    "nutrition": {
+      "kcal": 667,
+      "protein": 38,
+      "carbs": 44,
+      "fat": 38,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "xmas-2",
+    "title": "Maple & Brown Sugar Glazed Christmas Ham",
+    "cuisine": "Christmas",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 60,
+    "servings": 8,
+    "tags": [
+      "christmas",
+      "holiday",
+      "ham",
+      "sweet",
+      "glaze"
+    ],
+    "emoji": "🍖",
+    "description": "Juicy spiral-sliced ham brushed with a caramelized honey, mustard, and spiced orange glaze.",
+    "ingredients": [
+      {
+        "name": "ham",
+        "qty": 2.75,
+        "unit": "lb"
+      },
+      {
+        "name": "honey",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "mustard",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "butter",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "cranberries",
+        "qty": 2,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Score ham in a diamond pattern and warm in a covered roasting pan at 325°F.",
+      "Simmer honey, Dijon mustard, melted butter, and cranberries into a glossy glaze.",
+      "Brush glaze generously over ham during the final 20 minutes of baking until bubbly."
+    ],
+    "nutrition": {
+      "kcal": 366,
+      "protein": 24,
+      "carbs": 23,
+      "fat": 20,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "xmas-3",
+    "title": "Baked Cranberry & Walnut Brie en Croûte",
+    "cuisine": "Christmas",
+    "mealTime": "Snacks",
+    "prepTime": 10,
+    "cookTime": 18,
+    "servings": 6,
+    "tags": [
+      "christmas",
+      "holiday",
+      "cheese",
+      "appetizer",
+      "party"
+    ],
+    "emoji": "🧀",
+    "description": "Warm, gooey wheel of brie topped with tart cranberry compote, honey, and toasted walnuts.",
+    "ingredients": [
+      {
+        "name": "cheese",
+        "qty": 9,
+        "unit": "oz"
+      },
+      {
+        "name": "cranberries",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "walnuts",
+        "qty": 12,
+        "unit": "tbsp"
+      },
+      {
+        "name": "honey",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "bread",
+        "qty": 12,
+        "unit": "slices"
+      }
+    ],
+    "steps": [
+      "Top a wheel of brie cheese with cranberry sauce, chopped walnuts, and a drizzle of honey.",
+      "Bake at 375°F (190°C) for 15–18 minutes until the center is molten.",
+      "Serve immediately with warm sliced baguette or crackers."
+    ],
+    "nutrition": {
+      "kcal": 601,
+      "protein": 21,
+      "carbs": 56,
+      "fat": 36,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "xmas-4",
+    "title": "Spiced Gingerbread & Berry Christmas Morning Pancakes",
+    "cuisine": "Christmas",
+    "mealTime": "Breakfast",
+    "prepTime": 10,
+    "cookTime": 12,
+    "servings": 3,
+    "tags": [
+      "christmas",
+      "holiday",
+      "breakfast",
+      "sweet",
+      "pancakes"
+    ],
+    "emoji": "🥞",
+    "description": "Fluffy holiday oat-flour pancakes spiced with cinnamon and ginger, topped with berries and honey.",
+    "ingredients": [
+      {
+        "name": "oats",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "eggs",
+        "qty": 6,
+        "unit": "whole"
+      },
+      {
+        "name": "milk",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "berries",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "butter",
+        "qty": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Blend rolled oats into fine flour and whisk with eggs, milk, honey, and warm holiday spices.",
+      "Ladle onto a buttered griddle over medium heat until bubbles form, then flip.",
+      "Serve stacked high with fresh berries, butter, and warm honey."
+    ],
+    "nutrition": {
+      "kcal": 445,
+      "protein": 18,
+      "carbs": 40,
+      "fat": 24,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "xmas-5",
+    "title": "Holiday Leftover Turkey, Brie & Cranberry Melt",
+    "cuisine": "Christmas",
+    "mealTime": "Lunch",
+    "prepTime": 5,
+    "cookTime": 8,
+    "servings": 2,
+    "tags": [
+      "christmas",
+      "holiday",
+      "sandwich",
+      "leftovers"
+    ],
+    "emoji": "🥪",
+    "description": "Crispy golden grilled sandwich stacked with holiday roast meat, melted cheese, and tart cranberries.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "name": "turkey",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "cheese",
+        "qty": 3,
+        "unit": "oz"
+      },
+      {
+        "name": "cranberries",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "spinach",
+        "qty": 2,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Spread cranberry sauce and layer sliced turkey, brie or cheddar cheese, and spinach on bread.",
+      "Butter outer slices and toast in a skillet for 3–4 minutes per side until melty and crisp."
+    ],
+    "nutrition": {
+      "kcal": 645,
+      "protein": 51,
+      "carbs": 36,
+      "fat": 34,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "tg-1",
+    "title": "Herb-Butter Roasted Turkey Breast & Pan Gravy",
+    "cuisine": "Thanksgiving",
+    "mealTime": "Dinner",
+    "prepTime": 20,
+    "cookTime": 65,
+    "servings": 6,
+    "tags": [
+      "thanksgiving",
+      "holiday",
+      "turkey",
+      "roast",
+      "feast"
+    ],
+    "emoji": "🦃",
+    "description": "Golden, juicy Thanksgiving turkey breast roasted with sage butter, garlic, and rich pan gravy.",
+    "ingredients": [
+      {
+        "name": "turkey",
+        "qty": 2.5,
+        "unit": "lb"
+      },
+      {
+        "name": "butter",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 9,
+        "unit": "cloves"
+      },
+      {
+        "name": "onion",
+        "qty": 1.5,
+        "unit": "whole"
+      },
+      {
+        "name": "potatoes",
+        "qty": 3,
+        "unit": "lb"
+      },
+      {
+        "name": "cranberries",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Massage turkey breast with softened garlic-herb butter, salt, and black pepper.",
+      "Roast over sliced onions at 350°F until golden and tender; rest 20 minutes.",
+      "Serve sliced alongside mashed potatoes and tart cranberry sauce."
+    ],
+    "nutrition": {
+      "kcal": 522,
+      "protein": 42,
+      "carbs": 47,
+      "fat": 18,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "tg-2",
+    "title": "Maple Roasted Butternut Squash & Walnut Salad",
+    "cuisine": "Thanksgiving",
+    "mealTime": "Lunch",
+    "prepTime": 12,
+    "cookTime": 25,
+    "servings": 4,
+    "tags": [
+      "thanksgiving",
+      "autumn",
+      "vegetarian",
+      "squash",
+      "salad"
+    ],
+    "emoji": "🍂",
+    "description": "Caramelized autumn squash cubes tossed with baby spinach, dried cranberries, walnuts, and feta.",
+    "ingredients": [
+      {
+        "name": "butternut squash",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "spinach",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "name": "cranberries",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "walnuts",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "feta cheese",
+        "qty": 4,
+        "unit": "oz"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Toss cubed butternut squash with olive oil, honey, and salt; roast at 400°F for 25 minutes.",
+      "Arrange warm squash over fresh baby spinach with toasted walnuts, cranberries, and crumbled feta."
+    ],
+    "nutrition": {
+      "kcal": 474,
+      "protein": 10,
+      "carbs": 35,
+      "fat": 36,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "tg-3",
+    "title": "Velvety Garlic & Herb Thanksgiving Mashed Potatoes",
+    "cuisine": "Thanksgiving",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 6,
+    "tags": [
+      "thanksgiving",
+      "potatoes",
+      "comfort food",
+      "side dish"
+    ],
+    "emoji": "🥔",
+    "description": "Cloud-soft Yukon gold potatoes whipped with roasted garlic, warm milk, and sweet cream butter.",
+    "ingredients": [
+      {
+        "name": "potatoes",
+        "qty": 3,
+        "unit": "lb"
+      },
+      {
+        "name": "butter",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "milk",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "garlic",
+        "qty": 9,
+        "unit": "cloves"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 12,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Simmer peeled, cubed potatoes with whole garlic cloves in salted water until tender.",
+      "Drain well and mash with melted butter, warm milk, and grated parmesan until silky."
+    ],
+    "nutrition": {
+      "kcal": 406,
+      "protein": 14,
+      "carbs": 45,
+      "fat": 19,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "tg-4",
+    "title": "Spiced Pumpkin & Honey Morning Oat Bowl",
+    "cuisine": "Thanksgiving",
+    "mealTime": "Breakfast",
+    "prepTime": 5,
+    "cookTime": 7,
+    "servings": 2,
+    "tags": [
+      "thanksgiving",
+      "autumn",
+      "pumpkin",
+      "breakfast",
+      "oats"
+    ],
+    "emoji": "🎃",
+    "description": "Cozy autumn oatmeal swirled with pumpkin purée, warm spices, toasted walnuts, and yogurt.",
+    "ingredients": [
+      {
+        "name": "oats",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "pumpkin",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "milk",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "walnuts",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "yogurt",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Simmer rolled oats and milk with pumpkin purée and cinnamon until creamy.",
+      "Top bowls with a swirl of yogurt, toasted walnuts, and a drizzle of honey."
+    ],
+    "nutrition": {
+      "kcal": 460,
+      "protein": 19,
+      "carbs": 47,
+      "fat": 24,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "tg-5",
+    "title": "Roasted Pumpkin & Honey Whipped Feta Dip",
+    "cuisine": "Thanksgiving",
+    "mealTime": "Snacks",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 4,
+    "tags": [
+      "thanksgiving",
+      "autumn",
+      "appetizer",
+      "dip"
+    ],
+    "emoji": "🥧",
+    "description": "Savory-sweet autumn dip blending whipped feta, spiced pumpkin, toasted walnuts, and warm bread.",
+    "ingredients": [
+      {
+        "name": "pumpkin",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "feta cheese",
+        "qty": 4,
+        "unit": "oz"
+      },
+      {
+        "name": "yogurt",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "walnuts",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "bread",
+        "qty": 8,
+        "unit": "slices"
+      }
+    ],
+    "steps": [
+      "Whisk feta cheese, yogurt, and pumpkin purée until smooth and airy.",
+      "Top with crushed walnuts and honey; serve with toasted rustic bread."
+    ],
+    "nutrition": {
+      "kcal": 581,
+      "protein": 24,
+      "carbs": 62,
+      "fat": 29,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "sp-1",
+    "title": "Spring Asparagus, Lemon & Pea Risotto-Style Pasta",
+    "cuisine": "Easter & Spring",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "tags": [
+      "spring",
+      "easter",
+      "vegetarian",
+      "pasta",
+      "fresh"
+    ],
+    "emoji": "🌷",
+    "description": "Bright springtime pasta tossed with tender asparagus tips, sweet peas, lemon zest, and parmesan.",
+    "ingredients": [
+      {
+        "name": "pasta",
+        "qty": 9,
+        "unit": "oz"
+      },
+      {
+        "name": "asparagus",
+        "qty": 12,
+        "unit": "spears"
+      },
+      {
+        "name": "peas",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.75,
+        "unit": "whole"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "butter",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 4.5,
+        "unit": "cloves"
+      }
+    ],
+    "steps": [
+      "Cook pasta in salted water, adding bite-sized asparagus pieces and peas during the final 3 minutes.",
+      "Toss drained pasta and veggies with butter, minced garlic, fresh lemon juice, and parmesan."
+    ],
+    "nutrition": {
+      "kcal": 568,
+      "protein": 23,
+      "carbs": 77,
+      "fat": 19,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "sp-2",
+    "title": "Herbed Spring Deviled Eggs with Chives",
+    "cuisine": "Easter & Spring",
+    "mealTime": "Snacks",
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 4,
+    "tags": [
+      "easter",
+      "spring",
+      "eggs",
+      "appetizer",
+      "party"
+    ],
+    "emoji": "🥚",
+    "description": "Classic Easter party deviled eggs whipped with Dijon mustard, yogurt, and fresh green onions.",
+    "ingredients": [
+      {
+        "name": "eggs",
+        "qty": 8,
+        "unit": "whole"
+      },
+      {
+        "name": "mustard",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "yogurt",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "green onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "name": "lemon",
+        "qty": 1,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Hard-boil eggs for 10 minutes, cool in ice water, peel, and slice in half.",
+      "Mash yolks with Dijon mustard, Greek yogurt, a squeeze of lemon, and salt; pipe back into whites and top with green onions."
+    ],
+    "nutrition": {
+      "kcal": 228,
+      "protein": 23,
+      "carbs": 8,
+      "fat": 11,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "sp-3",
+    "title": "Spring Berry & Lemon Ricotta Brioche Toast",
+    "cuisine": "Easter & Spring",
+    "mealTime": "Breakfast",
+    "prepTime": 8,
+    "cookTime": 5,
+    "servings": 2,
+    "tags": [
+      "easter",
+      "spring",
+      "brunch",
+      "berries",
+      "sweet"
+    ],
+    "emoji": "🍓",
+    "description": "Golden brunch toast layered with lemon-whipped yogurt cheese, macerated berries, and honey.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "name": "yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "berries",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "honey",
+        "qty": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Whisk thick yogurt with lemon zest and honey.",
+      "Spread generously over golden toasted bread and pile high with fresh spring berries."
+    ],
+    "nutrition": {
+      "kcal": 314,
+      "protein": 16,
+      "carbs": 58,
+      "fat": 3,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "bbq-1",
+    "title": "Backyard Honey-Mustard BBQ Glazed Chicken",
+    "cuisine": "Summer BBQ",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "tags": [
+      "bbq",
+      "summer",
+      "4th of july",
+      "grilled",
+      "chicken"
+    ],
+    "emoji": "🔥",
+    "description": "Smoky-sweet charred chicken glazed with sticky honey, mustard, garlic, and summer corn.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "name": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "mustard",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "corn",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Whisk honey, mustard, minced garlic, and olive oil into a tangy BBQ glaze.",
+      "Grill or pan-sear chicken breasts, brushing with glaze until caramelized; serve with buttered corn."
+    ],
+    "nutrition": {
+      "kcal": 436,
+      "protein": 38,
+      "carbs": 34,
+      "fat": 17,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "bbq-2",
+    "title": "Charred Sweet Corn, Black Bean & Avocado Fiesta Salad",
+    "cuisine": "Summer BBQ",
+    "mealTime": "Lunch",
+    "prepTime": 10,
+    "cookTime": 8,
+    "servings": 4,
+    "tags": [
+      "bbq",
+      "summer",
+      "4th of july",
+      "salad",
+      "vegetarian"
+    ],
+    "emoji": "🌽",
+    "description": "Zesty cookout side or lunch bowl packed with blistered corn, black beans, tomatoes, lime, and avocado.",
+    "ingredients": [
+      {
+        "name": "corn",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "beans",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "avocado",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "lime",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Char sweet corn kernels in a hot skillet until lightly blistered.",
+      "Toss warm corn with rinsed black beans, diced tomatoes, cubed avocado, lime juice, and olive oil."
+    ],
+    "nutrition": {
+      "kcal": 421,
+      "protein": 13,
+      "carbs": 50,
+      "fat": 23,
+      "fiber": 17
+    }
+  },
+  {
+    "id": "bbq-3",
+    "title": "Red, White & Blue 4th of July Berry Yogurt Bark",
+    "cuisine": "Summer BBQ",
+    "mealTime": "Snacks",
+    "prepTime": 8,
+    "cookTime": 0,
+    "servings": 4,
+    "tags": [
+      "summer",
+      "4th of july",
+      "dessert",
+      "berries",
+      "no-bake"
+    ],
+    "emoji": "🎆",
+    "description": "Chilled honey-vanilla yogurt bark studded with strawberries, blueberries, and crunchy oats.",
+    "ingredients": [
+      {
+        "name": "yogurt",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "berries",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "oats",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "banana",
+        "qty": 2,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Spread honey-sweetened yogurt onto a parchment-lined tray and scatter fresh berries, banana slices, and oats.",
+      "Freeze for 2 hours until firm, then break into festive chilled shards."
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": 13,
+      "carbs": 54,
+      "fat": 2,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "it-1",
+    "title": "Classic Garlic Tomato Basil Pasta",
+    "cuisine": "Italian",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "pasta",
+      "quick",
+      "vegetarian"
+    ],
+    "emoji": "🍝",
+    "description": "Al dente pasta tossed in a fragrant roasted garlic, ripe tomato, and olive oil sauce.",
+    "ingredients": [
+      {
+        "name": "pasta",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "basil",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Bring a large pot of salted water to a boil and cook pasta until al dente.",
+      "Sauté thinly sliced garlic in olive oil over medium heat until golden and fragrant.",
+      "Add diced tomatoes and simmer for 8 minutes until saucy; season with salt and pepper.",
+      "Toss drained pasta into the skillet with fresh basil and grated parmesan cheese."
+    ],
+    "nutrition": {
+      "kcal": 520,
+      "protein": 20,
+      "carbs": 70,
+      "fat": 18,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "it-2",
+    "title": "Tuscan Spinach & Egg Frittata",
+    "cuisine": "Italian",
+    "mealTime": "Breakfast",
+    "prepTime": 8,
+    "cookTime": 12,
+    "servings": 2,
+    "tags": [
+      "eggs",
+      "breakfast",
+      "vegetarian",
+      "low-carb"
+    ],
+    "emoji": "🍳",
+    "description": "Fluffy baked Italian omelet loaded with wilted baby spinach, garlic, and melted cheese.",
+    "ingredients": [
+      {
+        "name": "eggs",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "spinach",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "cheese",
+        "qty": 3,
+        "unit": "oz"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Whisk 6 eggs in a bowl with a pinch of salt, pepper, and half the grated cheese.",
+      "Sauté garlic and fresh spinach in an oven-safe skillet with olive oil until wilted.",
+      "Pour eggs over the greens, top with halved cherry tomatoes and remaining cheese.",
+      "Cook on stovetop for 3 minutes, then broil for 4–5 minutes until puffed and golden."
+    ],
+    "nutrition": {
+      "kcal": 438,
+      "protein": 25,
+      "carbs": 10,
+      "fat": 34,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "it-3",
+    "title": "Caprese & Chicken Panini Melt",
+    "cuisine": "Italian",
+    "mealTime": "Lunch",
+    "prepTime": 10,
+    "cookTime": 8,
+    "servings": 2,
+    "tags": [
+      "sandwich",
+      "chicken",
+      "quick"
+    ],
+    "emoji": "🥪",
+    "description": "Crisp toasted bread layered with sliced chicken breast, fresh tomatoes, basil, and melty cheese.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "name": "chicken breast",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "cheese",
+        "qty": 3,
+        "unit": "oz"
+      },
+      {
+        "name": "basil",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Brush outer slices of bread lightly with olive oil.",
+      "Layer cooked sliced chicken breast, ripe tomato slices, cheese, and basil leaves inside.",
+      "Press in a skillet or panini grill over medium heat for 3–4 minutes per side until golden and melted."
+    ],
+    "nutrition": {
+      "kcal": 630,
+      "protein": 53,
+      "carbs": 36,
+      "fat": 30,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "it-4",
+    "title": "Roasted Garlic Tomato Bruschetta",
+    "cuisine": "Italian",
+    "mealTime": "Snacks",
+    "prepTime": 10,
+    "cookTime": 5,
+    "servings": 4,
+    "tags": [
+      "appetizer",
+      "vegetarian",
+      "quick"
+    ],
+    "emoji": "🥖",
+    "description": "Crunchy toasted bread rubbed with garlic and topped with marinated diced tomatoes and basil.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 8,
+        "unit": "slices"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "olive oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "basil",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Dice ripe tomatoes and toss with minced garlic, olive oil, chopped basil, and salt.",
+      "Toast sliced rustic bread until crisp around the edges.",
+      "Spoon the fresh tomato mixture generously over each warm toast slice and serve immediately."
+    ],
+    "nutrition": {
+      "kcal": 279,
+      "protein": 8,
+      "carbs": 36,
+      "fat": 12,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "it-5",
+    "title": "Creamy White Bean & Spinach Skillet",
+    "cuisine": "Italian",
+    "mealTime": "Dinner",
+    "prepTime": 5,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "beans",
+      "vegetarian",
+      "skillet",
+      "healthy"
+    ],
+    "emoji": "🍲",
+    "description": "Hearty Tuscan-style white beans simmered with garlic, tomatoes, spinach, and parmesan.",
+    "ingredients": [
+      {
+        "name": "beans",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "spinach",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Warm olive oil in a deep skillet and sauté minced garlic for 1 minute.",
+      "Stir in rinsed white beans and diced tomatoes; simmer for 8 minutes.",
+      "Fold in fresh spinach until wilted, then finish with parmesan cheese and crusty bread."
+    ],
+    "nutrition": {
+      "kcal": 324,
+      "protein": 18,
+      "carbs": 29,
+      "fat": 17,
+      "fiber": 10
+    }
+  },
+  {
+    "id": "it-6",
+    "title": "Crispy Parmesan Zucchini Bites",
+    "cuisine": "Italian",
+    "mealTime": "Snacks",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "tags": [
+      "vegetarian",
+      "crispy",
+      "low-carb"
+    ],
+    "emoji": "🥒",
+    "description": "Oven-baked zucchini rounds crusted in savory parmesan cheese and Italian herbs.",
+    "ingredients": [
+      {
+        "name": "zucchini",
+        "qty": 1.5,
+        "unit": "whole"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "olive oil",
+        "qty": 2.25,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 4.5,
+        "unit": "cloves"
+      }
+    ],
+    "steps": [
+      "Slice zucchini into 1/4-inch coins and toss with olive oil and garlic powder.",
+      "Press each round into grated parmesan cheese and arrange on a baking sheet.",
+      "Bake at 425°F (220°C) for 14–16 minutes until crisp and golden brown."
+    ],
+    "nutrition": {
+      "kcal": 198,
+      "protein": 9,
+      "carbs": 5,
+      "fat": 16,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "mx-1",
+    "title": "Huevos Rancheros Skillet",
+    "cuisine": "Mexican",
+    "mealTime": "Breakfast",
+    "prepTime": 8,
+    "cookTime": 12,
+    "servings": 2,
+    "tags": [
+      "eggs",
+      "mexican",
+      "breakfast",
+      "spicy"
+    ],
+    "emoji": "🌮",
+    "description": "Warm tortillas topped with spiced black beans, sunny-side eggs, salsa, and creamy avocado.",
+    "ingredients": [
+      {
+        "name": "eggs",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "tortillas",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "name": "beans",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "avocado",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "cheese",
+        "qty": 3,
+        "unit": "oz"
+      }
+    ],
+    "steps": [
+      "Simmer black beans with diced tomatoes and a pinch of cumin in a skillet.",
+      "Make small wells in the beans and crack in the eggs; cover and cook until whites are set.",
+      "Serve over warmed tortillas topped with sliced avocado and crumbled cheese."
+    ],
+    "nutrition": {
+      "kcal": 749,
+      "protein": 38,
+      "carbs": 64,
+      "fat": 39,
+      "fiber": 17
+    }
+  },
+  {
+    "id": "mx-2",
+    "title": "Zesty Chicken & Black Bean Burrito Bowl",
+    "cuisine": "Mexican",
+    "mealTime": "Dinner",
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "bowl",
+      "chicken",
+      "healthy",
+      "mexican"
+    ],
+    "emoji": "🥗",
+    "description": "Flavor-packed rice bowl loaded with seared spiced chicken, black beans, tomatoes, and avocado.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "beans",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "avocado",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "lime",
+        "qty": 1,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Season chicken breast with cumin, paprika, salt, and lime juice; pan-sear 6 minutes per side.",
+      "Warm cooked rice and black beans separately.",
+      "Assemble bowls with rice, beans, sliced chicken, diced tomatoes, and fresh avocado."
+    ],
+    "nutrition": {
+      "kcal": 622,
+      "protein": 49,
+      "carbs": 72,
+      "fat": 16,
+      "fiber": 16
+    }
+  },
+  {
+    "id": "mx-3",
+    "title": "Loaded Black Bean & Cheese Quesadilla",
+    "cuisine": "Mexican",
+    "mealTime": "Lunch",
+    "prepTime": 5,
+    "cookTime": 8,
+    "servings": 2,
+    "tags": [
+      "quick",
+      "vegetarian",
+      "cheese",
+      "mexican"
+    ],
+    "emoji": "🫓",
+    "description": "Golden crispy flour tortillas stuffed with seasoned black beans, melted cheese, and tomatoes.",
+    "ingredients": [
+      {
+        "name": "tortillas",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "name": "cheese",
+        "qty": 3,
+        "unit": "oz"
+      },
+      {
+        "name": "beans",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "avocado",
+        "qty": 1,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Layer shredded cheese, drained black beans, and diced tomatoes over half of each tortilla.",
+      "Fold tortillas in half and toast in a dry skillet over medium heat for 3 minutes per side.",
+      "Slice into wedges and serve with fresh avocado slices."
+    ],
+    "nutrition": {
+      "kcal": 605,
+      "protein": 26,
+      "carbs": 63,
+      "fat": 30,
+      "fiber": 17
+    }
+  },
+  {
+    "id": "mx-4",
+    "title": "Chunky Fresh Guacamole & Tortilla Crisps",
+    "cuisine": "Mexican",
+    "mealTime": "Snacks",
+    "prepTime": 10,
+    "cookTime": 5,
+    "servings": 3,
+    "tags": [
+      "vegan",
+      "avocado",
+      "dip",
+      "snack"
+    ],
+    "emoji": "🥑",
+    "description": "Hand-mashed ripe avocados with bright lime juice, diced tomatoes, garlic, and baked tortilla chips.",
+    "ingredients": [
+      {
+        "name": "avocado",
+        "qty": 1.5,
+        "unit": "whole"
+      },
+      {
+        "name": "lime",
+        "qty": 1.5,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 3,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 4.5,
+        "unit": "cloves"
+      },
+      {
+        "name": "tortillas",
+        "qty": 6,
+        "unit": "pcs"
+      }
+    ],
+    "steps": [
+      "Cut tortillas into triangles and bake at 375°F for 6 minutes until crisp.",
+      "Mash ripe avocados with fresh lime juice, minced garlic, and salt.",
+      "Fold in finely diced tomatoes and serve immediately with warm tortilla chips."
+    ],
+    "nutrition": {
+      "kcal": 338,
+      "protein": 8,
+      "carbs": 46,
+      "fat": 15,
+      "fiber": 11
+    }
+  },
+  {
+    "id": "mx-5",
+    "title": "Sizzling Chicken Fajita Skillet",
+    "cuisine": "Mexican",
+    "mealTime": "Dinner",
+    "prepTime": 12,
+    "cookTime": 12,
+    "servings": 2,
+    "tags": [
+      "chicken",
+      "skillet",
+      "spicy",
+      "mexican"
+    ],
+    "emoji": "🌶️",
+    "description": "Seared strips of chicken breast with caramelized bell peppers, onions, and warm tortillas.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "bell pepper",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "onion",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "tortillas",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "name": "lime",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Slice chicken breast, bell peppers, and onion into thin strips.",
+      "Sear chicken in hot olive oil until browned, then toss in peppers and onions for 5 minutes.",
+      "Finish with a squeeze of fresh lime juice and serve with warm tortillas."
+    ],
+    "nutrition": {
+      "kcal": 493,
+      "protein": 41,
+      "carbs": 40,
+      "fat": 18,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "as-1",
+    "title": "15-Minute Garlic Egg Fried Rice",
+    "cuisine": "Asian-Inspired",
+    "mealTime": "Lunch",
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 2,
+    "tags": [
+      "rice",
+      "quick",
+      "stir-fry",
+      "asian"
+    ],
+    "emoji": "🍚",
+    "description": "Wok-tossed rice with scrambled eggs, aromatic garlic, green onions, and savory soy sauce.",
+    "ingredients": [
+      {
+        "name": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "eggs",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "soy sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "green onion",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Scramble eggs in a hot oiled skillet or wok, then set aside.",
+      "Sauté minced garlic and chopped green onions for 30 seconds.",
+      "Add cold cooked rice and soy sauce; stir-fry on high heat for 4 minutes, then fold eggs back in."
+    ],
+    "nutrition": {
+      "kcal": 422,
+      "protein": 18,
+      "carbs": 41,
+      "fat": 20,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "as-2",
+    "title": "Honey Garlic Sesame Chicken & Rice",
+    "cuisine": "Asian-Inspired",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "chicken",
+      "sweet",
+      "asian",
+      "rice"
+    ],
+    "emoji": "🍗",
+    "description": "Tender glazed chicken bites coated in a sticky sweet-and-savory honey garlic soy reduction.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "soy sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "honey",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "broccoli",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Cut chicken breast into bite-size cubes and sear in a skillet until golden.",
+      "Whisk soy sauce, honey, and minced garlic; pour over chicken and simmer until glossy.",
+      "Serve over steamed rice alongside tender-crisp steamed broccoli."
+    ],
+    "nutrition": {
+      "kcal": 459,
+      "protein": 42,
+      "carbs": 61,
+      "fat": 5,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "as-3",
+    "title": "Savory Scallion & Egg Breakfast Wrap",
+    "cuisine": "Asian-Inspired",
+    "mealTime": "Breakfast",
+    "prepTime": 5,
+    "cookTime": 8,
+    "servings": 1,
+    "tags": [
+      "eggs",
+      "wrap",
+      "quick",
+      "breakfast"
+    ],
+    "emoji": "🌯",
+    "description": "Street-food inspired crispy egg and scallion crepe rolled inside a warm tortilla with soy glaze.",
+    "ingredients": [
+      {
+        "name": "eggs",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "tortillas",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "name": "green onion",
+        "qty": 1,
+        "unit": "stalk"
+      },
+      {
+        "name": "soy sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "spinach",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Whisk 2 eggs with chopped green onions and a dash of soy sauce.",
+      "Pour eggs into a hot greased pan, add a handful of spinach, and press a tortilla directly on top.",
+      "Flip once set, warm for 1 minute, roll tightly, and slice in half."
+    ],
+    "nutrition": {
+      "kcal": 345,
+      "protein": 20,
+      "carbs": 34,
+      "fat": 14,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "as-4",
+    "title": "Garlic Ginger Smashed Cucumber Salad",
+    "cuisine": "Asian-Inspired",
+    "mealTime": "Snacks",
+    "prepTime": 8,
+    "cookTime": 0,
+    "servings": 2,
+    "tags": [
+      "vegan",
+      "no-cook",
+      "salad",
+      "refreshing"
+    ],
+    "emoji": "🥒",
+    "description": "Crunchy chilled cucumber ribbons tossed in a tangy soy, garlic, and sesame dressing.",
+    "ingredients": [
+      {
+        "name": "cucumber",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "soy sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "honey",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "green onion",
+        "qty": 2,
+        "unit": "stalk"
+      }
+    ],
+    "steps": [
+      "Lightly smash whole cucumber with the flat of a knife and chop into bite-sized chunks.",
+      "Toss with minced garlic, soy sauce, a drizzle of honey, and sliced green onions.",
+      "Chill for 5 minutes for maximum crunch and flavor."
+    ],
+    "nutrition": {
+      "kcal": 96,
+      "protein": 3,
+      "carbs": 23,
+      "fat": 0,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "as-5",
+    "title": "Teriyaki Beef & Broccoli Stir-Fry",
+    "cuisine": "Asian-Inspired",
+    "mealTime": "Dinner",
+    "prepTime": 12,
+    "cookTime": 12,
+    "servings": 2,
+    "tags": [
+      "beef",
+      "stir-fry",
+      "asian",
+      "rice"
+    ],
+    "emoji": "🥦",
+    "description": "Quick-seared steak strips and crisp broccoli florets glazed in ginger-garlic soy sauce.",
+    "ingredients": [
+      {
+        "name": "beef",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "broccoli",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "soy sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "honey",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "rice",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Sear thinly sliced beef in a blazing hot pan for 2–3 minutes; remove and set aside.",
+      "Stir-fry broccoli florets with a splash of water until bright green.",
+      "Return beef to the pan with soy sauce, honey, and garlic; toss and serve over steamed rice."
+    ],
+    "nutrition": {
+      "kcal": 526,
+      "protein": 36,
+      "carbs": 61,
+      "fat": 15,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "md-1",
+    "title": "Greek Chickpea & Cucumber Power Bowl",
+    "cuisine": "Mediterranean",
+    "mealTime": "Lunch",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 2,
+    "tags": [
+      "vegetarian",
+      "no-cook",
+      "bowl",
+      "healthy"
+    ],
+    "emoji": "🥙",
+    "description": "Refreshing no-cook Mediterranean bowl with chickpeas, crisp cucumber, tomatoes, and feta.",
+    "ingredients": [
+      {
+        "name": "chickpeas",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "cucumber",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "feta cheese",
+        "qty": 2,
+        "unit": "oz"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.5,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Rinse and drain chickpeas and place in two shallow bowls.",
+      "Top with diced cucumber, halved cherry tomatoes, and crumbled feta cheese.",
+      "Drizzle generously with extra virgin olive oil, fresh lemon juice, and dried oregano."
+    ],
+    "nutrition": {
+      "kcal": 337,
+      "protein": 13,
+      "carbs": 33,
+      "fat": 19,
+      "fiber": 9
+    }
+  },
+  {
+    "id": "md-2",
+    "title": "Lemon Herb Chicken & Roasted Veggies",
+    "cuisine": "Mediterranean",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 22,
+    "servings": 2,
+    "tags": [
+      "chicken",
+      "roast",
+      "healthy",
+      "sheet-pan"
+    ],
+    "emoji": "🍋",
+    "description": "One-pan juicy lemon-garlic chicken breast roasted alongside zucchini and cherry tomatoes.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "zucchini",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Toss chicken breast, sliced zucchini, and tomatoes with olive oil, garlic, and lemon juice.",
+      "Arrange on a sheet pan and roast at 400°F (200°C) for 20–22 minutes until chicken is cooked through.",
+      "Finish with fresh lemon zest and pan juices."
+    ],
+    "nutrition": {
+      "kcal": 326,
+      "protein": 38,
+      "carbs": 11,
+      "fat": 15,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "md-3",
+    "title": "Mediterranean Shakshuka Poached Eggs",
+    "cuisine": "Mediterranean",
+    "mealTime": "Breakfast",
+    "prepTime": 8,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "eggs",
+      "breakfast",
+      "vegetarian",
+      "spicy"
+    ],
+    "emoji": "🍅",
+    "description": "Eggs gently poached in a spiced tomato, bell pepper, and garlic sauce topped with feta.",
+    "ingredients": [
+      {
+        "name": "eggs",
+        "qty": 4,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "bell pepper",
+        "qty": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "feta cheese",
+        "qty": 2,
+        "unit": "oz"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Sauté diced bell pepper and garlic in olive oil until softened.",
+      "Add crushed or diced tomatoes and simmer for 8 minutes until thickened.",
+      "Crack eggs into hollows in the sauce, cover for 5 minutes until set, and sprinkle with feta."
+    ],
+    "nutrition": {
+      "kcal": 351,
+      "protein": 19,
+      "carbs": 12,
+      "fat": 26,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "md-4",
+    "title": "Whipped Feta & Honey Dip with Toasts",
+    "cuisine": "Mediterranean",
+    "mealTime": "Snacks",
+    "prepTime": 7,
+    "cookTime": 4,
+    "servings": 3,
+    "tags": [
+      "appetizer",
+      "cheese",
+      "dip",
+      "vegetarian"
+    ],
+    "emoji": "🧀",
+    "description": "Creamy whipped feta cheese drizzled with warm honey and olive oil, served with crisp bread.",
+    "ingredients": [
+      {
+        "name": "feta cheese",
+        "qty": 3,
+        "unit": "oz"
+      },
+      {
+        "name": "yogurt",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "olive oil",
+        "qty": 2.25,
+        "unit": "tbsp"
+      },
+      {
+        "name": "bread",
+        "qty": 6,
+        "unit": "slices"
+      }
+    ],
+    "steps": [
+      "Blend or mash feta cheese with Greek yogurt and olive oil until smooth and creamy.",
+      "Transfer to a shallow bowl and drizzle with honey.",
+      "Serve alongside warm toasted bread slices or cucumber rounds."
+    ],
+    "nutrition": {
+      "kcal": 453,
+      "protein": 19,
+      "carbs": 53,
+      "fat": 19,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "md-5",
+    "title": "Lemony Spinach & Chickpea Orzo",
+    "cuisine": "Mediterranean",
+    "mealTime": "Dinner",
+    "prepTime": 8,
+    "cookTime": 15,
+    "servings": 2,
+    "tags": [
+      "pasta",
+      "vegetarian",
+      "healthy",
+      "quick"
+    ],
+    "emoji": "🌿",
+    "description": "Bright, comforting pasta simmered with chickpeas, baby spinach, garlic, and fresh lemon.",
+    "ingredients": [
+      {
+        "name": "pasta",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "name": "chickpeas",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "spinach",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "lemon",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "olive oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Cook small pasta shapes in salted water; reserve 1/2 cup pasta water before draining.",
+      "Sauté garlic in olive oil, add chickpeas and spinach until wilted.",
+      "Toss pasta with the chickpea mixture, lemon juice, and a splash of pasta water."
+    ],
+    "nutrition": {
+      "kcal": 556,
+      "protein": 19,
+      "carbs": 89,
+      "fat": 14,
+      "fiber": 11
+    }
+  },
+  {
+    "id": "am-1",
+    "title": "Berry & Honey Overnight Oat Bowl",
+    "cuisine": "American Comfort",
+    "mealTime": "Breakfast",
+    "prepTime": 5,
+    "cookTime": 5,
+    "servings": 1,
+    "tags": [
+      "oats",
+      "breakfast",
+      "healthy",
+      "sweet"
+    ],
+    "emoji": "🥣",
+    "description": "Creamy rolled oats simmered with milk, swirled with sweet honey, yogurt, and fresh berries.",
+    "ingredients": [
+      {
+        "name": "oats",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "milk",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "berries",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "yogurt",
+        "qty": 0.5,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Simmer rolled oats and milk in a small saucepan for 5 minutes until thick and creamy.",
+      "Transfer to a bowl and top with a dollop of yogurt, fresh berries, and a drizzle of honey."
+    ],
+    "nutrition": {
+      "kcal": 264,
+      "protein": 14,
+      "carbs": 43,
+      "fat": 4,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "am-2",
+    "title": "Classic Avocado & Egg Diner Toast",
+    "cuisine": "American Comfort",
+    "mealTime": "Breakfast",
+    "prepTime": 5,
+    "cookTime": 6,
+    "servings": 1,
+    "tags": [
+      "eggs",
+      "avocado",
+      "breakfast",
+      "quick"
+    ],
+    "emoji": "🥑",
+    "description": "Thick-cut golden toast layered with smashed avocado, fried eggs, and cracked black pepper.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 2,
+        "unit": "slices"
+      },
+      {
+        "name": "avocado",
+        "qty": 0.5,
+        "unit": "whole"
+      },
+      {
+        "name": "eggs",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 1,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Toast thick slices of bread until golden and crisp.",
+      "Mash ripe avocado with salt and spread evenly over the warm toast.",
+      "Top with fried or scrambled eggs and sliced fresh tomatoes."
+    ],
+    "nutrition": {
+      "kcal": 446,
+      "protein": 21,
+      "carbs": 42,
+      "fat": 23,
+      "fiber": 9
+    }
+  },
+  {
+    "id": "am-3",
+    "title": "Ultimate Diner Grilled Cheese & Tomato",
+    "cuisine": "American Comfort",
+    "mealTime": "Lunch",
+    "prepTime": 5,
+    "cookTime": 8,
+    "servings": 1,
+    "tags": [
+      "sandwich",
+      "cheese",
+      "comfort food",
+      "quick"
+    ],
+    "emoji": "🧀",
+    "description": "Buttery golden-griddled bread oozing with melted cheddar cheese and juicy tomato slices.",
+    "ingredients": [
+      {
+        "name": "bread",
+        "qty": 2,
+        "unit": "slices"
+      },
+      {
+        "name": "cheese",
+        "qty": 1.5,
+        "unit": "oz"
+      },
+      {
+        "name": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "tomatoes",
+        "qty": 1,
+        "unit": "whole"
+      }
+    ],
+    "steps": [
+      "Butter the outside of two slices of bread.",
+      "Layer generous slices of cheese and thin tomato slices inside.",
+      "Griddle in a skillet over medium-low heat for 3–4 minutes per side until deeply golden."
+    ],
+    "nutrition": {
+      "kcal": 454,
+      "protein": 18,
+      "carbs": 36,
+      "fat": 28,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "am-4",
+    "title": "Skillet Cheesy Broccoli Chicken & Rice",
+    "cuisine": "American Comfort",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "tags": [
+      "chicken",
+      "rice",
+      "comfort food",
+      "skillet"
+    ],
+    "emoji": "🥘",
+    "description": "One-pot family favorite combining tender diced chicken, broccoli, rice, and melted cheddar.",
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "name": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "name": "broccoli",
+        "qty": 2.25,
+        "unit": "cup"
+      },
+      {
+        "name": "cheese",
+        "qty": 4.5,
+        "unit": "oz"
+      },
+      {
+        "name": "garlic",
+        "qty": 4.5,
+        "unit": "cloves"
+      },
+      {
+        "name": "milk",
+        "qty": 0.75,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Sauté diced chicken breast and garlic in a deep skillet until lightly browned.",
+      "Stir in cooked rice, steamed broccoli florets, and a splash of milk.",
+      "Fold in shredded cheese until velvety and melted throughout."
+    ],
+    "nutrition": {
+      "kcal": 613,
+      "protein": 57,
+      "carbs": 47,
+      "fat": 21,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "am-5",
+    "title": "Crispy Garlic Herb Roasted Potatoes",
+    "cuisine": "American Comfort",
+    "mealTime": "Dinner",
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 3,
+    "tags": [
+      "potatoes",
+      "roast",
+      "vegetarian",
+      "crispy"
+    ],
+    "emoji": "🥔",
+    "description": "Golden oven-roasted baby potatoes tossed with butter, garlic, and parmesan.",
+    "ingredients": [
+      {
+        "name": "potatoes",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "name": "garlic",
+        "qty": 4.5,
+        "unit": "cloves"
+      },
+      {
+        "name": "butter",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "parmesan cheese",
+        "qty": 6,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Cut potatoes into bite-size wedges and toss with melted butter, minced garlic, and salt.",
+      "Roast at 425°F (220°C) for 25 minutes until crisp outside and fluffy inside.",
+      "Toss with grated parmesan cheese right out of the oven."
+    ],
+    "nutrition": {
+      "kcal": 369,
+      "protein": 13,
+      "carbs": 42,
+      "fat": 18,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "am-6",
+    "title": "Peanut Butter Banana Oat Energy Bites",
+    "cuisine": "American Comfort",
+    "mealTime": "Snacks",
+    "prepTime": 8,
+    "cookTime": 0,
+    "servings": 4,
+    "tags": [
+      "no-cook",
+      "sweet",
+      "snack",
+      "oats"
+    ],
+    "emoji": "🍌",
+    "description": "No-bake chewy oat bites sweetened with mashed banana and honey for an instant energy boost.",
+    "ingredients": [
+      {
+        "name": "oats",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "banana",
+        "qty": 2,
+        "unit": "whole"
+      },
+      {
+        "name": "peanut butter",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "name": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Mash ripe banana in a mixing bowl until smooth.",
+      "Stir in rolled oats, peanut butter, and honey until a thick dough forms.",
+      "Roll into 8 bite-size balls and chill for 10 minutes before snacking."
+    ],
+    "nutrition": {
+      "kcal": 382,
+      "protein": 11,
+      "carbs": 51,
+      "fat": 18,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "am-7",
+    "title": "Creamy Berry Yogurt Parfait Cup",
+    "cuisine": "American Comfort",
+    "mealTime": "Snacks",
+    "prepTime": 4,
+    "cookTime": 0,
+    "servings": 1,
+    "tags": [
+      "no-cook",
+      "healthy",
+      "berries",
+      "snack"
+    ],
+    "emoji": "🍓",
+    "description": "Layers of creamy yogurt, sweet honey, crunchy oats, and fresh mixed berries.",
+    "ingredients": [
+      {
+        "name": "yogurt",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "berries",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "oats",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "honey",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Spoon half the yogurt into a glass or bowl and drizzle with honey.",
+      "Add a layer of fresh berries and rolled oats, then repeat layers to the top."
+    ],
+    "nutrition": {
+      "kcal": 227,
+      "protein": 12,
+      "carbs": 40,
+      "fat": 2,
+      "fiber": 3
+    }
+  }
+]

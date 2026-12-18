@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+db/
+tests/
+.git/
+.github/
+.pytest_cache/
+.env
+data/recipes_raw.js
+data/recipes_raw.json
+data/enrich_recipes.js

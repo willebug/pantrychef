@@ -1,0 +1,14 @@
+services:
+  pantrychef:
+    build: .
+    container_name: pantrychef
+    restart: unless-stopped
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./db:/app/db
+    environment:
+      - KITCHEN_NAME=${KITCHEN_NAME:-My Kitchen}
+      - APP_PIN=${APP_PIN:-}
+      - PANTRYCHEF_DB=/app/db/pantrychef.db
+      - PANTRYCHEF_SEED=/app/data/recipes_enriched.json
